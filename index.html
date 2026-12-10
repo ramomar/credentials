@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+  <div class="app">
+    <aside class="editor">
+      <div class="toolbar">
+        <button class="primary" id="btn-pdf" title="Downloads the PDF exactly as previewed">Download PDF</button>
+        <button id="btn-export">Save JSON</button>
+        <button id="btn-import">Load JSON</button>
+        <input type="file" id="file-import" accept="application/json,.json" hidden>
+        <span class="spacer"></span>
+        <button id="btn-reset" class="danger" title="Replace everything with the sample resume">Reset</button>
+      </div>
+      <div class="editor-body" id="editor"></div>
+    </aside>
+    <main class="preview" id="preview">
+      <div class="preview-status" id="status"></div>
+      <div class="pages-scaler" id="scaler"><div class="pages" id="pages"></div></div>
+    </main>
+  </div>
+  <div id="measure"></div>
+
+  <script src="vendor/pdf-lib.min.js"></script>
+  <script src="vendor/fontkit.umd.min.js"></script>
+  <script src="fonts/pdf-fonts.js"></script>
+  <script src="pdf-export.js?v=11"></script>
+  <script src="default-resume.js?v=11"></script>
+  <script src="app.js?v=11"></script>
+</body>
+</html>
