@@ -5,12 +5,12 @@ Source Sans Pro, with section icons and contact details as icon lines.
 
 ## Example
 
-[`example.pdf`](example.pdf) is an example resume made with this app, for a
+[`docs/example.pdf`](docs/example.pdf) is an example resume made with this app, for a
 made-up person (the built-in sample content). Click a page to open the PDF.
 
 <p>
-  <a href="example.pdf"><img src="docs/example-page1.png" width="49%" alt="Example resume, page 1"></a>
-  <a href="example.pdf"><img src="docs/example-page2.png" width="49%" alt="Example resume, page 2"></a>
+  <a href="docs/example.pdf"><img src="docs/example-page1.png" width="49%" alt="Example resume, page 1"></a>
+  <a href="docs/example.pdf"><img src="docs/example-page2.png" width="49%" alt="Example resume, page 2"></a>
 </p>
 
 ## Run
