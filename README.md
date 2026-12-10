@@ -15,6 +15,8 @@ made-up person (the built-in sample content). Click a page to open the PDF.
 
 ## Run
 
+Use it online at https://ramomar.github.io/credentials/, or run it locally.
+
 Open `index.html` directly in any browser (Safari included), or serve the folder:
 
     python3 -m http.server 5178    # then visit http://localhost:5178
